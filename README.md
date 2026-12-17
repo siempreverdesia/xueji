@@ -1,4 +1,31 @@
-# 学迹 · 每一步，都算数。
+![学迹 · Xueji study planner](xueji-cover.png)
+
+# 学迹 · Xueji
+
+**把复习计划、课件和专注记录放在一起。** 从课程导图选出今天的任务，在日历里安排时间，学完后回看自己的进度。打开浏览器即可体验，无需注册。
+
+Xueji is a study planner for students. Break a course into tasks, attach your notes, import an ICS timetable and track focus sessions. Try the sample workspace without signing up. Your records stay in this browser and do not sync across devices.
+
+![React](https://img.shields.io/badge/React-19-086C86?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-6-764ABC?logo=vite&logoColor=white)
+![Dexie](https://img.shields.io/badge/Dexie-IndexedDB-00796B)
+[![GitHub Stars](https://img.shields.io/github/stars/siempreverdesia/xueji?style=social)](https://github.com/siempreverdesia/xueji/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/siempreverdesia/xueji?style=social)](https://github.com/siempreverdesia/xueji/forks)
+
+**[在线体验 · Try Xueji](https://siempreverdesia.github.io/xueji/)** · [查看图文指南](#guide)
+
+## 15 秒看学迹 · Quick tour
+
+![从课程导图到学习时间线的六屏循环演示](xueji-tour.gif)
+
+如果学迹帮你安排好了下一次复习，欢迎点击仓库右上角的 **☆ Star** 收藏项目，方便下次找到它。
+
+If Xueji helps you study, give it a **Star** on GitHub to find it again.
+
+<a id="guide"></a>
+
+## 使用指南 · Study with Xueji
 
 [打开学迹网页版](https://siempreverdesia.github.io/xueji/) · [我的课程](https://siempreverdesia.github.io/xueji/#courses) · [日程日历](https://siempreverdesia.github.io/xueji/#calendar) · [成长记录](https://siempreverdesia.github.io/xueji/#growth)
 
